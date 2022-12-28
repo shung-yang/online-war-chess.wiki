@@ -1,8 +1,7 @@
 # Working on
-***
 * member system
 
-In plan
+# In plan
 * gaming room 開設/關閉
 * 下棋系統(第一版)
   * 雙方擁有一模一樣的戰棋
