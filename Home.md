@@ -1,1 +1,12 @@
-Welcome to the online-war-chess wiki!
+### Online War Chess
+這款遊戲採多人連線戰棋玩法，玩家可以自訂戰棋的攻擊力、移動範圍等設定，不再受官方規則的限制，讓對戰更具彈性。目前，該遊戲仍處於開發階段（v1版本），我們計劃先開發一套預設的戰棋系統來進行演示。未來的開發方向詳情請參閱[Wiki Page](https://github.com/shung-yang/online-war-chess/wiki/Future-Idea)。online-war-chess 是使用 Golang 來構建後端，前端部分則托管在 online_chess_frontend repository 中。
+
+---
+
+### Steps before you first run this project
+* set .env according to .env.example
+* run migration
+`go run ./migration`
+
+### Start the app
+`go run .`
